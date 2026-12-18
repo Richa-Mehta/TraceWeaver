@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# VM and memory files
+*.vmem
+*.vmss
+*.vmsn
+*.vmdk
+*.vmx
+*.nvram
+*.iso
+
+# Forensic evidence (never commit raw evidence)
+*.raw
+*.mem
+*.dmp
+*.E01
+*.evtx
+*.pf
+evidence/
+memdumps/
